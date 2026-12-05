@@ -153,6 +153,6 @@ int main() {
 
 ## RESULT:
 Thus the program has been executed by using CUDA to perform 2D Sobel edge detection on an image using parallel GPU computing and analyze its execution time.
-Total time taken: 0.145312 milliseconds
+Total time taken: 0.178912 milliseconds
 
 
